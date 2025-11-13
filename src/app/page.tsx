@@ -1,65 +1,114 @@
-import Image from "next/image";
+import Skills from "../components/Skills";
+import Footer from "../components/Footer";
 
-export default function Home() {
+export default function Page() {
   return (
-    <div className="flex min-h-screen items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex min-h-screen w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the page.tsx file.
+    <div className="scroll-smooth bg-pink-50 min-h-screen">
+      {/* Hero / Home Section */}
+      <section
+        id="home"
+        className="flex flex-col sm:flex-row justify-between items-center px-6 sm:px-12 py-28 bg-pink-100 rounded-xl mx-4 shadow-[0_0_3px_#ff69b4]"
+      >
+        <div>
+          <h1 className="text-6xl font-extrabold text-pink-900 mb-4 tracking-wide">
+            𝓗𝓲, 𝓘’𝓶 <span className="text-pink-600 italic"> 𝓦𝓪𝓳𝓮𝓮𝓱𝓪</span>
           </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
+          <p className="text-2xl text-pink-700 font-semibold">
+            My Goal <span className="text-pink-600">→ Build Amazing Websites</span>
           </p>
         </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
+        <div className="w-56 h-56 rounded-xl overflow-hidden mt-8 sm:mt-0">
+          <img
+            src="/img.jpg"
+            alt="img.jpg"
+            className="w-full h-full object-cover"
+          />
         </div>
-      </main>
+      </section>
+
+      {/* About Section */}
+      <section
+        id="about"
+        className="px-6 sm:px-12 py-16 bg-white rounded-xl shadow-[0_0_3px_#ff69b4] mx-4"
+      >
+        <h2 className="text-3xl font-bold text-pink-900 mb-6">About Me</h2>
+        <p className="text-gray-700 mb-8">
+          Hi! I’m a passionate web developer creating elegant and responsive websites with pink & white theme 💖.
+        </p>
+        <div className="grid sm:grid-cols-3 gap-6">
+          {/* About Pic 1 */}
+          <div className="w-full h-64 rounded-xl overflow-hidden border-2 border-pink-600 shadow-md">
+            <img src="/img6.jpg" alt="img6.jpg" className="w-full h-full object-cover" />
+            <span className="mt-2 block text-center text-pink-700 text-sm font-semibold">Education</span>
+          </div>
+
+          {/* About Pic 2 */}
+          <div className="w-full h-64 rounded-xl overflow-hidden border-2 border-pink-600 shadow-md">
+            <img src="/img5.jpg" alt="img5.jpg" className="w-full h-full object-cover" />
+            <span className="mt-2 block text-center text-pink-700 text-sm font-semibold">Abilities</span>
+          </div>
+
+          {/* About Pic 3 */}
+          <div className="w-full h-64 rounded-xl overflow-hidden border-2 border-pink-600 shadow-md">
+            <img src="/img4.jpg" alt="img4.jpg" className="w-full h-full object-cover" />
+            <span className="mt-2 block text-center text-pink-700 text-sm font-semibold">Experience</span>
+          </div>
+        </div>
+      </section>
+
+      {/* Skills Section */}
+      <Skills />
+
+      {/* Projects Section */}
+      <section
+        id="projects"
+        className="px-6 sm:px-12 py-16 bg-pink-100 rounded-xl shadow-[0_0_3px_#ff69b4] mx-4"
+      >
+        <h2 className="text-3xl font-bold text-pink-900 mb-6">Projects</h2>
+        <div className="grid sm:grid-cols-3 gap-6">
+          {/* Project 1 */}
+          <div className="bg-white rounded-xl p-6 shadow-md hover:shadow-lg transition flex flex-col items-center justify-center">
+            <div className="w-40 h-40 rounded-xl overflow-hidden mb-4">
+              <img src="/img1.jpg" alt="img1.jpg" className="w-full h-full object-cover" />
+            </div>
+            <h3 className="text-xl font-semibold text-pink-700">Portfolio Website</h3>
+          </div>
+
+          {/* Project 2 */}
+          <div className="bg-white rounded-xl p-6 shadow-md hover:shadow-lg transition flex flex-col items-center justify-center">
+            <div className="w-40 h-40 rounded-xl overflow-hidden mb-4">
+              <img src="/img2.jpg" alt="img2.jpg" className="w-full h-full object-cover" />
+            </div>
+            <h3 className="text-xl font-semibold text-pink-700">E-Commerce App</h3>
+          </div>
+
+          {/* Project 3 */}
+          <div className="bg-white rounded-xl p-6 shadow-md hover:shadow-lg transition flex flex-col items-center justify-center">
+            <div className="w-40 h-40 rounded-xl overflow-hidden mb-4">
+              <img src="/img3.jpg" alt="img3.jpg" className="w-full h-full object-cover" />
+            </div>
+            <h3 className="text-xl font-semibold text-pink-700">Blog Platform</h3>
+          </div>
+        </div>
+      </section>
+
+      {/* Contact Section */}
+      <section
+        id="contact"
+        className="px-6 sm:px-12 py-16 bg-pink-100 rounded-xl shadow-[0_0_3px_#ff69b4] mx-4"
+      >
+        <h2 className="text-3xl font-bold text-pink-900 mb-4">Contact</h2>
+        <p className="text-gray-700 mb-8">
+          Feel free to reach out! Email me or connect through social links.
+        </p>
+        <div className="flex justify-center space-x-6 text-pink-700 font-semibold">
+          <span>Email-wajeehaakhtar714@gmail.com</span>
+          <span>GitHub--acounthttps://github.com/wajeehaakhtar714-jpg</span>
+          <span>https://vercel.com/wajeeha-akhtars-projects</span>
+        </div>
+      </section>
+
+    
     </div>
   );
 }
